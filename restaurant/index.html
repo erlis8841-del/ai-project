@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nocturne — Fine Dining Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html" class="logo">NOCTURNE</a>
+
+      <button class="hamburger" aria-label="Toggle navigation" onclick="document.querySelector('.nav-links').classList.toggle('open')">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links">
+        <a href="index.html" class="active" data-i18n="nav_home">Home</a>
+        <a href="menu.html" data-i18n="nav_menu">Menu</a>
+        <a href="about.html" data-i18n="nav_about">About</a>
+        <a href="reservations.html" data-i18n="nav_reservations">Reservations</a>
+        <a href="gallery.html" data-i18n="nav_gallery">Gallery</a>
+
+        <div class="lang-switch">
+          <button data-lang="en" class="active" onclick="setLang('en')">EN</button>
+          <button data-lang="es" onclick="setLang('es')">ES</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1 data-i18n="hero_title">Where Every Bite Tells a <span>Story</span></h1>
+        <p data-i18n="hero_sub">A refined dining experience crafted from locally sourced ingredients, seasonal menus, and an atmosphere that lingers long after dessert.</p>
+        <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+          <a href="menu.html" class="btn btn-primary" data-i18n="hero_btn_menu">Explore Menu</a>
+          <a href="reservations.html" class="btn btn-outline" data-i18n="hero_btn_book">Book a Table</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Dishes -->
+    <section>
+      <div class="container">
+        <h2 class="section-title" data-i18n="featured_title">Chef's Highlights</h2>
+        <p class="section-subtitle" data-i18n="featured_sub">Seasonal favourites handpicked by our executive chef</p>
+
+        <div class="card-grid">
+          <div class="card">
+            <img class="card-img" src="https://images.unsplash.com/photo-1625943553852-781c6dd46faa?w=600" alt="Seared Scallops" loading="lazy">
+            <div class="card-body">
+              <h3 data-i18n="dish1_name">Seared Scallops</h3>
+              <p data-i18n="dish1_desc">Pan-seared Hokkaido scallops with saffron beurre blanc, crispy capers, and micro greens.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <img class="card-img" src="https://images.unsplash.com/photo-1476124369491-e7addf5db371?w=600" alt="Truffle Risotto" loading="lazy">
+            <div class="card-body">
+              <h3 data-i18n="dish2_name">Truffle Risotto</h3>
+              <p data-i18n="dish2_desc">Arborio rice slow-cooked with wild mushrooms, black truffle, aged parmesan, and truffle oil.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <img class="card-img" src="https://images.unsplash.com/photo-1624353365286-3f8d62daad51?w=600" alt="Chocolate Fondant" loading="lazy">
+            <div class="card-body">
+              <h3 data-i18n="dish3_name">Dark Chocolate Fondant</h3>
+              <p data-i18n="dish3_desc">Warm molten chocolate cake with vanilla bean ice cream and raspberry coulis.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>NOCTURNE</h4>
+        <p data-i18n="footer_about">Nocturne is an independent fine-dining restaurant in the heart of London, crafting memorable evenings since 2012.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer_links">Quick Links</h4>
+        <a href="menu.html" data-i18n="nav_menu">Menu</a>
+        <a href="about.html" data-i18n="nav_about">About</a>
+        <a href="reservations.html" data-i18n="nav_reservations">Reservations</a>
+        <a href="gallery.html" data-i18n="nav_gallery">Gallery</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer_follow">Follow Us</h4>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">Twitter / X</a>
+      </div>
+    </div>
+    <p data-i18n="footer_copy">© 2026 Nocturne Restaurant. All rights reserved.</p>
+  </footer>
+
+  <script src="assets/js/i18n.js"></script>
+</body>
+</html>
